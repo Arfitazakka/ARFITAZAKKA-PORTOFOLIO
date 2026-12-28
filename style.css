@@ -1,0 +1,190 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #FFFDF5;
+    background-image: radial-gradient(#ffd6e5 1.8px, transparent 1.8px);
+    background-size: 24px 24px;
+    color: #18181B;
+}
+
+.container {
+    width: 92%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Navbar */
+.navbar {
+    position: sticky;
+    top: 0;
+    background: #FFFDF5;
+    border-bottom: 3px solid #18181B;
+    z-index: 100;
+    padding: 14px 0;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: #18181B;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #FF3B7F;
+}
+
+.nav-links {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #18181B;
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.btn-nav {
+    background: #FF3B7F;
+    color: #fff !important;
+    padding: 8px 18px;
+    border-radius: 999px;
+    border: 2px solid #18181B;
+    box-shadow: 3px 3px 0 #18181B;
+}
+
+/* Area Slide */
+.slides-wrapper {
+    padding: 36px 0 60px;
+}
+
+.slide-list {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.slide-card {
+    background: #fff;
+    border: 3px solid #18181B;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 8px 8px 0 #FF3B7F;
+}
+
+.slide-card:nth-child(3n+2) {
+    box-shadow: 8px 8px 0 #7CC4FA;
+}
+
+.slide-card:nth-child(3n+3) {
+    box-shadow: 8px 8px 0 #FFD93D;
+}
+
+.slide-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Footer */
+.footer {
+    background: #2D6A4F;
+    color: #fff;
+    padding: 48px 0 32px;
+    text-align: center;
+    border-top: 4px solid #18181B;
+}
+
+.footer h2 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 2rem;
+    color: #FFD93D;
+    margin-bottom: 8px;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin: 20px 0 24px;
+}
+
+.contact-links a {
+    background: #fff;
+    color: #18181B;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 10px 20px;
+    border-radius: 999px;
+    border: 2.5px solid #18181B;
+    box-shadow: 4px 4px 0 #18181B;
+}
+
+.contact-links a:hover {
+    background: #FFD93D;
+}
+
+.copyright {
+    border-top: 2px dashed rgba(255, 255, 255, 0.3);
+    padding-top: 18px;
+    font-size: 0.85rem;
+    opacity: 0.9;
+} 
+
+.slide-card {
+    position: relative; /* Wajib ada supaya kotak klik menempel pas di gambar */
+}
+
+.hotspot-link {
+    position: absolute;
+    display: block;
+    z-index: 10;
+    cursor: pointer;
+    background: transparent; /* Transparan total agar menyatu dengan gambar */
+}
+
+/* Efek tipis saat kursor diarahkan ke teks Hasil Karya */
+.hotspot-link:hover {
+    background: rgba(255, 59, 127, 0.15);
+    border-radius: 6px;
+}
+
+.slide-card {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.slide-card.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.clickable-area {
+  position: absolute;
+  z-index: 25;
+  display: block;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.clickable-area:hover {
+  background-color: rgba(255, 45, 120, 0.12);
+}
